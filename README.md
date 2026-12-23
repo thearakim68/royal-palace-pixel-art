@@ -58,6 +58,26 @@ For the full film and verification run
 Invoke-Item .\output\Jasmine.mp4
 ```
 
+## Live preview and local save
+
+After setup, choose **Terminal → Run Task → Live preview and save MP4**. A 360 × 640 window shows the animation while the full 1080 × 1920 MP4 is saved. The preview follows rendering speed. Closing it early leaves the render running. Wait for **Saved** in the terminal.
+
+For a five-second test, run the command for your system. Omit `--seconds 5` for the full film.
+
+**macOS**
+
+```sh
+.venv/bin/python main.py --show --seconds 5
+```
+
+**Windows PowerShell**
+
+```powershell
+.\.venv\Scripts\python.exe main.py --show --seconds 5
+```
+
+The popup needs `ffplay -version` to work in the same terminal. If it is missing, install an FFmpeg distribution with FFplay and restart VS Code. The video still saves without it. The default build task saves without a window.
+
 ## Finding your render
 
 The full video is **output/Jasmine.mp4** inside this project. Subsequent runs replace the same file after encoding succeeds. Add `--output "output/take-2.mp4"` to save another take. For a slower computer add `--workers 1`. Wait for the **Saved** message before opening the film.
