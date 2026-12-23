@@ -16,6 +16,20 @@
         "isDefault": true
       },
       "problemMatcher": []
+    },
+    {
+      "label": "Live preview and save MP4",
+      "type": "process",
+      "command": "${workspaceFolder}/.venv/bin/python",
+      "windows": {
+        "command": "${workspaceFolder}/.venv/Scripts/python.exe"
+      },
+      "args": [
+        "main.py",
+        "--show"
+      ],
+      "group": "build",
+      "problemMatcher": []
     }
   ]
 }
